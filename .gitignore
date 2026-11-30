@@ -1,2 +1,3 @@
 /generated/
-/build/
+/build/*
+!/build/Camera07.rbxlx
